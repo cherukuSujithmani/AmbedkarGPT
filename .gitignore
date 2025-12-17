@@ -1,0 +1,5 @@
+venv
+chunks.json
+community_data.json
+knowledge_graph.pkl
+__pycache__/

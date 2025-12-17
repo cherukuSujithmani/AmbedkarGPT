@@ -1,0 +1,24 @@
+# Core NLP & Embeddings
+sentence-transformers==2.6.1
+transformers==4.41.2
+torch==2.2.2
+
+# PDF Processing
+pypdf==4.2.0
+
+# NLP & Entity Extraction
+spacy==3.7.4
+
+# Graph & Community Detection
+networkx==3.3
+python-louvain==0.16
+
+# Similarity & ML Utils
+scikit-learn==1.4.2
+numpy==1.26.4
+
+# Tokenization
+tiktoken==0.7.0
+
+# Local LLM
+ollama==0.3.1
